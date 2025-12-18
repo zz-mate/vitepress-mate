@@ -1,0 +1,6 @@
+node_modules/
+
+# TypeScript 编译产物（生产环境编译生成，无需提交）
+dist/
+build/
+out/
